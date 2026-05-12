@@ -1,0 +1,7 @@
+C:\Users\tanulo\Desktop\Új mappa\doga_Telegi_Sandor_Levente\doga_Telegi_Sandor_Levente_2026.02.12\bin\Debug\doga_Telegi_Sandor_Levente_2026.02.12.exe.config
+C:\Users\tanulo\Desktop\Új mappa\doga_Telegi_Sandor_Levente\doga_Telegi_Sandor_Levente_2026.02.12\bin\Debug\doga_Telegi_Sandor_Levente_2026.02.12.exe
+C:\Users\tanulo\Desktop\Új mappa\doga_Telegi_Sandor_Levente\doga_Telegi_Sandor_Levente_2026.02.12\bin\Debug\doga_Telegi_Sandor_Levente_2026.02.12.pdb
+C:\Users\tanulo\Desktop\Új mappa\doga_Telegi_Sandor_Levente\doga_Telegi_Sandor_Levente_2026.02.12\obj\Debug\doga_Telegi_Sandor_Levente_2026.02.12.csprojAssemblyReference.cache
+C:\Users\tanulo\Desktop\Új mappa\doga_Telegi_Sandor_Levente\doga_Telegi_Sandor_Levente_2026.02.12\obj\Debug\doga_Telegi_Sandor_Levente_2026.02.12.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\Desktop\Új mappa\doga_Telegi_Sandor_Levente\doga_Telegi_Sandor_Levente_2026.02.12\obj\Debug\doga_Telegi_Sandor_Levente_2026.02.12.exe
+C:\Users\tanulo\Desktop\Új mappa\doga_Telegi_Sandor_Levente\doga_Telegi_Sandor_Levente_2026.02.12\obj\Debug\doga_Telegi_Sandor_Levente_2026.02.12.pdb
